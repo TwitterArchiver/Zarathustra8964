@@ -1,0 +1,408 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119848513601462272",
+        "3_2119848513580449792"
+      ]
+    },
+    "author_id": "2058879697011019776",
+    "conversation_id": "2119732065898049727",
+    "created_at": "2026-11-09T17:44:07.000Z",
+    "display_text_range": [
+      12,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T18:44:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119848521423859906"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2118993386543976448",
+          "start": 0,
+          "username": "XINGFUc4uu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/xFCY4o5ILD",
+          "end": 85,
+          "expanded_url": "https://x.com/Zarathustra8964/status/2119848521423859906/photo/1",
+          "media_key": "3_2119848513601462272",
+          "start": 62,
+          "url": "https://t.co/xFCY4o5ILD"
+        },
+        {
+          "display_url": "pic.x.com/xFCY4o5ILD",
+          "end": 85,
+          "expanded_url": "https://x.com/Zarathustra8964/status/2119848521423859906/photo/1",
+          "media_key": "3_2119848513580449792",
+          "start": 62,
+          "url": "https://t.co/xFCY4o5ILD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119848521423859906",
+    "in_reply_to_user_id": "2118993386543976448",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119848513601462272"
+      },
+      {
+        "media_key": "3_2119848513580449792"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119732065898049727",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@XINGFUc4uu 这个角色早就不是任何人的所有物了，或者换句话来说，任何人都可以是她的所有者，我至少在去年就了解此事 https://t.co/xFCY4o5ILD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119848513601462272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWs2_d7a4AAwVt2.jpg",
+        "width": 946
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119848513580449792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWs2_d2aQAAZxwB.jpg",
+        "width": 946
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119732051213701120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrNEduaUAADOvx.jpg",
+        "width": 1194
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119732051226361857",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrNEdxbgAE4c6q.jpg",
+        "width": 2032
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119732051289219072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrNEeAaoAAcLV5.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119732052056809472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrNEg3bIAArWmd.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119848513601462272",
+            "3_2119848513580449792"
+          ]
+        },
+        "author_id": "2058879697011019776",
+        "conversation_id": "2119732065898049727",
+        "created_at": "2026-11-09T17:44:07.000Z",
+        "display_text_range": [
+          12,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T18:44:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119848521423859906"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2118993386543976448",
+              "start": 0,
+              "username": "XINGFUc4uu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/xFCY4o5ILD",
+              "end": 85,
+              "expanded_url": "https://x.com/Zarathustra8964/status/2119848521423859906/photo/1",
+              "media_key": "3_2119848513601462272",
+              "start": 62,
+              "url": "https://t.co/xFCY4o5ILD"
+            },
+            {
+              "display_url": "pic.x.com/xFCY4o5ILD",
+              "end": 85,
+              "expanded_url": "https://x.com/Zarathustra8964/status/2119848521423859906/photo/1",
+              "media_key": "3_2119848513580449792",
+              "start": 62,
+              "url": "https://t.co/xFCY4o5ILD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119848521423859906",
+        "in_reply_to_user_id": "2118993386543976448",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119848513601462272"
+          },
+          {
+            "media_key": "3_2119848513580449792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119732065898049727",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XINGFUc4uu 这个角色早就不是任何人的所有物了，或者换句话来说，任何人都可以是她的所有者，我至少在去年就了解此事 https://t.co/xFCY4o5ILD"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119732051213701120",
+            "3_2119732051226361857",
+            "3_2119732051289219072",
+            "3_2119732052056809472"
+          ]
+        },
+        "author_id": "2118993386543976448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1537182142450372608",
+              "name": "AI image generation"
+            }
+          }
+        ],
+        "conversation_id": "2119732065898049727",
+        "created_at": "2026-11-09T10:01:21.000Z",
+        "display_text_range": [
+          0,
+          201
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T11:01:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119732065898049727"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 191,
+              "start": 188,
+              "tag": "oc"
+            },
+            {
+              "end": 201,
+              "start": 192,
+              "tag": "publicOC"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UMqBJtuMjJ",
+              "end": 225,
+              "expanded_url": "https://x.com/XINGFUc4uu/status/2119732065898049727/photo/1",
+              "media_key": "3_2119732051213701120",
+              "start": 202,
+              "url": "https://t.co/UMqBJtuMjJ"
+            },
+            {
+              "display_url": "pic.x.com/UMqBJtuMjJ",
+              "end": 225,
+              "expanded_url": "https://x.com/XINGFUc4uu/status/2119732065898049727/photo/1",
+              "media_key": "3_2119732051226361857",
+              "start": 202,
+              "url": "https://t.co/UMqBJtuMjJ"
+            },
+            {
+              "display_url": "pic.x.com/UMqBJtuMjJ",
+              "end": 225,
+              "expanded_url": "https://x.com/XINGFUc4uu/status/2119732065898049727/photo/1",
+              "media_key": "3_2119732051289219072",
+              "start": 202,
+              "url": "https://t.co/UMqBJtuMjJ"
+            },
+            {
+              "display_url": "pic.x.com/UMqBJtuMjJ",
+              "end": 225,
+              "expanded_url": "https://x.com/XINGFUc4uu/status/2119732065898049727/photo/1",
+              "media_key": "3_2119732052056809472",
+              "start": 202,
+              "url": "https://t.co/UMqBJtuMjJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119732065898049727",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2119732051213701120"
+          },
+          {
+            "media_key": "3_2119732051226361857"
+          },
+          {
+            "media_key": "3_2119732051289219072"
+          },
+          {
+            "media_key": "3_2119732052056809472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 673,
+          "impression_count": 37151,
+          "like_count": 2336,
+          "quote_count": 4,
+          "reply_count": 15,
+          "retweet_count": 115
+        },
+        "reply_settings": "everyone",
+        "text": "Hello everyone, this is my second OC, nickname \"TIAN HU\".\nHer art was stolen, so she’s now a public OC.\nYou may adopt her &amp; make any fanworks.\n❌ NO AI, NO NSFW/18+, NO commercial use.\n#oc #publicOC https://t.co/UMqBJtuMjJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-25T12:00:57.000Z",
+        "description": "在你的个人资料中添加简介",
+        "id": "2058879697011019776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119848521423859906",
+        "name": "查拉图斯特拉.",
+        "pinned_tweet_id": "2114025251646656699",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058879697011019776/1779711138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058883784288927744/va7XxYIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 525,
+          "following_count": 166,
+          "like_count": 195,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 176
+        },
+        "url": "",
+        "username": "Zarathustra8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-07T09:07:08.000Z",
+        "description": "Hello, I'm XINGFU. My name means \"happiness\" in Chinese. I'm not good at English, so everything is machine-translated. My OC is Daisy, an adorable cow girl.",
+        "id": "2118993386543976448",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119844441796264436",
+        "name": "XINGFU",
+        "pinned_tweet_id": "2119604730792133007",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2118993386543976448/1794043711",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118998978364919808/guaC7MEi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2078,
+          "following_count": 3,
+          "like_count": 18,
+          "listed_count": 9,
+          "media_count": 10,
+          "tweet_count": 23
+        },
+        "url": "",
+        "username": "XINGFUc4uu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

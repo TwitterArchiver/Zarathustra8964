@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2058879697011019776",
+    "conversation_id": "2114024578351837664",
+    "created_at": "2026-10-24T16:41:12.000Z",
+    "display_text_range": [
+      15,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T17:41:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114034484018630658"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1257990957401702401",
+          "start": 0,
+          "username": "BaltripJewell"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114034484018630658",
+    "in_reply_to_user_id": "1257990957401702401",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114031433950081415",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BaltripJewell 我今晚拔了一百多根头发吃了一百多根头发吃的我一直在打嗝"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2058879697011019776",
+        "conversation_id": "2114024578351837664",
+        "created_at": "2026-10-24T16:41:12.000Z",
+        "display_text_range": [
+          15,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T17:41:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114034484018630658"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1257990957401702401",
+              "start": 0,
+              "username": "BaltripJewell"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114034484018630658",
+        "in_reply_to_user_id": "1257990957401702401",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114031433950081415",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BaltripJewell 我今晚拔了一百多根头发吃了一百多根头发吃的我一直在打嗝"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1257990957401702401",
+        "conversation_id": "2114024578351837664",
+        "created_at": "2026-10-24T16:29:05.000Z",
+        "display_text_range": [
+          17,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T17:29:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114031433950081415"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2058879697011019776",
+              "start": 0,
+              "username": "Zarathustra8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114031433950081415",
+        "in_reply_to_user_id": "2058879697011019776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114024578351837664",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Zarathustra8964 和回避型根本没办法建立深刻的连接，一直被无视完全是折磨，最后我被折磨的一吃饭就呕吐，极低体重，分手了好多了。。。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-25T12:00:57.000Z",
+        "description": "在你的个人资料中添加简介",
+        "id": "2058879697011019776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114034484018630658",
+        "name": "查拉图斯特拉.",
+        "pinned_tweet_id": "2114025251646656699",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058879697011019776/1779711138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058883784288927744/va7XxYIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 435,
+          "following_count": 150,
+          "like_count": 159,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 126
+        },
+        "url": "",
+        "username": "Zarathustra8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-06T11:09:55.000Z",
+        "description": "神游中💭",
+        "id": "1257990957401702401",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114031433950081415",
+        "name": "给巴黎一位小姐的信",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1257990957401702401/1775251691",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097776351122239488/TGr-WWEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56,
+          "following_count": 326,
+          "like_count": 469,
+          "listed_count": 0,
+          "media_count": 48,
+          "tweet_count": 1279
+        },
+        "url": "",
+        "username": "BaltripJewell",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

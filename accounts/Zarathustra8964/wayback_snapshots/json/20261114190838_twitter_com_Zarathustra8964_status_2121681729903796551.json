@@ -1,0 +1,159 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121681722496765952"
+      ]
+    },
+    "author_id": "2058879697011019776",
+    "conversation_id": "2121681729903796551",
+    "created_at": "2026-11-14T19:08:38.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T20:08:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121681729903796551"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/T4WtJhyl1b",
+          "end": 31,
+          "expanded_url": "https://x.com/Zarathustra8964/status/2121681729903796551/photo/1",
+          "media_key": "3_2121681722496765952",
+          "start": 8,
+          "url": "https://t.co/T4WtJhyl1b"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121681729903796551",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121681722496765952"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "偏头痛日常袭来 https://t.co/T4WtJhyl1b"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1108,
+        "media_key": "3_2121681722496765952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXG6SRPb0AABBnh.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121681722496765952"
+          ]
+        },
+        "author_id": "2058879697011019776",
+        "conversation_id": "2121681729903796551",
+        "created_at": "2026-11-14T19:08:38.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T20:08:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121681729903796551"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/T4WtJhyl1b",
+              "end": 31,
+              "expanded_url": "https://x.com/Zarathustra8964/status/2121681729903796551/photo/1",
+              "media_key": "3_2121681722496765952",
+              "start": 8,
+              "url": "https://t.co/T4WtJhyl1b"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121681729903796551",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121681722496765952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "偏头痛日常袭来 https://t.co/T4WtJhyl1b"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-25T12:00:57.000Z",
+        "description": "在你的个人资料中添加简介",
+        "id": "2058879697011019776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121681729903796551",
+        "name": "查拉图斯特拉.",
+        "pinned_tweet_id": "2114025251646656699",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058879697011019776/1779711138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058883784288927744/va7XxYIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 529,
+          "following_count": 167,
+          "like_count": 200,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 181
+        },
+        "url": "",
+        "username": "Zarathustra8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

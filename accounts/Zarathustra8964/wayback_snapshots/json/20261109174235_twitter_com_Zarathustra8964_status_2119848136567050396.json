@@ -1,0 +1,330 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2058879697011019776",
+    "conversation_id": "2119732065898049727",
+    "created_at": "2026-11-09T17:42:35.000Z",
+    "display_text_range": [
+      12,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T18:42:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119848136567050396"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2118993386543976448",
+          "start": 0,
+          "username": "XINGFUc4uu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119848136567050396",
+    "in_reply_to_user_id": "2118993386543976448",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119732065898049727",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@XINGFUc4uu 这不是流设吗（在我们国家的app上，这个角色很多人都有她的图片并且自称是她的主人）原因是这个角色最开始主人并不好好对待她有很多不好的事情发生在她身上，后来公开了这个角色"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119732051213701120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrNEduaUAADOvx.jpg",
+        "width": 1194
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119732051226361857",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrNEdxbgAE4c6q.jpg",
+        "width": 2032
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119732051289219072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrNEeAaoAAcLV5.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2119732052056809472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWrNEg3bIAArWmd.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2058879697011019776",
+        "conversation_id": "2119732065898049727",
+        "created_at": "2026-11-09T17:42:35.000Z",
+        "display_text_range": [
+          12,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T18:42:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119848136567050396"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2118993386543976448",
+              "start": 0,
+              "username": "XINGFUc4uu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119848136567050396",
+        "in_reply_to_user_id": "2118993386543976448",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119732065898049727",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XINGFUc4uu 这不是流设吗（在我们国家的app上，这个角色很多人都有她的图片并且自称是她的主人）原因是这个角色最开始主人并不好好对待她有很多不好的事情发生在她身上，后来公开了这个角色"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119732051213701120",
+            "3_2119732051226361857",
+            "3_2119732051289219072",
+            "3_2119732052056809472"
+          ]
+        },
+        "author_id": "2118993386543976448",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1537182142450372608",
+              "name": "AI image generation"
+            }
+          }
+        ],
+        "conversation_id": "2119732065898049727",
+        "created_at": "2026-11-09T10:01:21.000Z",
+        "display_text_range": [
+          0,
+          201
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T11:01:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119732065898049727"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 191,
+              "start": 188,
+              "tag": "oc"
+            },
+            {
+              "end": 201,
+              "start": 192,
+              "tag": "publicOC"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UMqBJtuMjJ",
+              "end": 225,
+              "expanded_url": "https://x.com/XINGFUc4uu/status/2119732065898049727/photo/1",
+              "media_key": "3_2119732051213701120",
+              "start": 202,
+              "url": "https://t.co/UMqBJtuMjJ"
+            },
+            {
+              "display_url": "pic.x.com/UMqBJtuMjJ",
+              "end": 225,
+              "expanded_url": "https://x.com/XINGFUc4uu/status/2119732065898049727/photo/1",
+              "media_key": "3_2119732051226361857",
+              "start": 202,
+              "url": "https://t.co/UMqBJtuMjJ"
+            },
+            {
+              "display_url": "pic.x.com/UMqBJtuMjJ",
+              "end": 225,
+              "expanded_url": "https://x.com/XINGFUc4uu/status/2119732065898049727/photo/1",
+              "media_key": "3_2119732051289219072",
+              "start": 202,
+              "url": "https://t.co/UMqBJtuMjJ"
+            },
+            {
+              "display_url": "pic.x.com/UMqBJtuMjJ",
+              "end": 225,
+              "expanded_url": "https://x.com/XINGFUc4uu/status/2119732065898049727/photo/1",
+              "media_key": "3_2119732052056809472",
+              "start": 202,
+              "url": "https://t.co/UMqBJtuMjJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119732065898049727",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2119732051213701120"
+          },
+          {
+            "media_key": "3_2119732051226361857"
+          },
+          {
+            "media_key": "3_2119732051289219072"
+          },
+          {
+            "media_key": "3_2119732052056809472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 666,
+          "impression_count": 36904,
+          "like_count": 2319,
+          "quote_count": 4,
+          "reply_count": 14,
+          "retweet_count": 113
+        },
+        "reply_settings": "everyone",
+        "text": "Hello everyone, this is my second OC, nickname \"TIAN HU\".\nHer art was stolen, so she’s now a public OC.\nYou may adopt her &amp; make any fanworks.\n❌ NO AI, NO NSFW/18+, NO commercial use.\n#oc #publicOC https://t.co/UMqBJtuMjJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-25T12:00:57.000Z",
+        "description": "在你的个人资料中添加简介",
+        "id": "2058879697011019776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119848136567050396",
+        "name": "查拉图斯特拉.",
+        "pinned_tweet_id": "2114025251646656699",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058879697011019776/1779711138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058883784288927744/va7XxYIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 525,
+          "following_count": 166,
+          "like_count": 195,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 175
+        },
+        "url": "",
+        "username": "Zarathustra8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-07T09:07:08.000Z",
+        "description": "Hello, I'm XINGFU. My name means \"happiness\" in Chinese. I'm not good at English, so everything is machine-translated. My OC is Daisy, an adorable cow girl.",
+        "id": "2118993386543976448",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119844441796264436",
+        "name": "XINGFU",
+        "pinned_tweet_id": "2119604730792133007",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2118993386543976448/1794043711",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118998978364919808/guaC7MEi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2078,
+          "following_count": 3,
+          "like_count": 18,
+          "listed_count": 9,
+          "media_count": 10,
+          "tweet_count": 23
+        },
+        "url": "",
+        "username": "XINGFUc4uu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

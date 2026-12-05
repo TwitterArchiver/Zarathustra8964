@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2058879697011019776",
+    "conversation_id": "2122528796557607196",
+    "created_at": "2026-11-17T15:05:46.000Z",
+    "display_text_range": [
+      29,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T16:05:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122707778263478510"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1599789890035556352",
+          "start": 0,
+          "username": "dbiyqifnzihnji1"
+        },
+        {
+          "end": 28,
+          "id": "1670327598596124674",
+          "start": 17,
+          "username": "kuroniko_m"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122707778263478510",
+    "in_reply_to_user_id": "1599789890035556352",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122700660638408745",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dbiyqifnzihnji1 @kuroniko_m 😂😂😂"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2058879697011019776",
+        "conversation_id": "2122528796557607196",
+        "created_at": "2026-11-17T15:05:46.000Z",
+        "display_text_range": [
+          29,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T16:05:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122707778263478510"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1599789890035556352",
+              "start": 0,
+              "username": "dbiyqifnzihnji1"
+            },
+            {
+              "end": 28,
+              "id": "1670327598596124674",
+              "start": 17,
+              "username": "kuroniko_m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122707778263478510",
+        "in_reply_to_user_id": "1599789890035556352",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122700660638408745",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dbiyqifnzihnji1 @kuroniko_m 😂😂😂"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1599789890035556352",
+        "conversation_id": "2122528796557607196",
+        "created_at": "2026-11-17T14:37:30.000Z",
+        "display_text_range": [
+          12,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T15:37:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122700660638408745"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1670327598596124674",
+              "start": 0,
+              "username": "kuroniko_m"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122700660638408745",
+        "in_reply_to_user_id": "1670327598596124674",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 113,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122528796557607196",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kuroniko_m 这有啥可气的，当中国人有啥不好"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-25T12:00:57.000Z",
+        "description": "在你的个人资料中添加简介",
+        "id": "2058879697011019776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122707778263478510",
+        "name": "查拉图斯特拉.",
+        "pinned_tweet_id": "2114025251646656699",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058879697011019776/1779711138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058883784288927744/va7XxYIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 539,
+          "following_count": 171,
+          "like_count": 196,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 186
+        },
+        "url": "",
+        "username": "Zarathustra8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-05T15:37:54.000Z",
+        "description": "",
+        "id": "1599789890035556352",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122700844412056027",
+        "name": "skiiyy",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1599789890035556352/1718988724",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1779007319780851712/LzhXx7kQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 45,
+          "like_count": 47,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 161
+        },
+        "url": "",
+        "username": "dbiyqifnzihnji1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-18T07:08:36.000Z",
+        "description": "",
+        "id": "1670327598596124674",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122573936659775559",
+        "name": "祈愿星",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1670327598596124674/1790239494",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103042935508062208/abMUzpIP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 66,
+          "following_count": 8,
+          "like_count": 340,
+          "listed_count": 1,
+          "media_count": 41,
+          "tweet_count": 95
+        },
+        "url": "",
+        "username": "kuroniko_m",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

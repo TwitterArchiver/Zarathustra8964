@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2058879697011019776",
+    "conversation_id": "2115777006151549020",
+    "created_at": "2026-10-29T20:56:11.000Z",
+    "display_text_range": [
+      12,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T21:56:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115910591697285577"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2112517952344096768",
+          "start": 0,
+          "username": "Linsu_0211"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115910591697285577",
+    "in_reply_to_user_id": "2112517952344096768",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115777006151549020",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Linsu_0211 就只是跳下去了而已"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2556,
+        "media_key": "3_2115776998207565824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVy_-FIasAA0kNB.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2058879697011019776",
+        "conversation_id": "2115777006151549020",
+        "created_at": "2026-10-29T20:56:11.000Z",
+        "display_text_range": [
+          12,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T21:56:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115910591697285577"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2112517952344096768",
+              "start": 0,
+              "username": "Linsu_0211"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115910591697285577",
+        "in_reply_to_user_id": "2112517952344096768",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115777006151549020",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Linsu_0211 就只是跳下去了而已"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115776998207565824"
+          ]
+        },
+        "author_id": "2112517952344096768",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2115777006151549020",
+        "created_at": "2026-10-29T12:05:22.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T13:05:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115777006151549020"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OFyjDspKfG",
+              "end": 33,
+              "expanded_url": "https://x.com/Linsu_0211/status/2115777006151549020/photo/1",
+              "media_key": "3_2115776998207565824",
+              "start": 10,
+              "url": "https://t.co/OFyjDspKfG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115777006151549020",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115776998207565824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 188,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我想找到这个视频。 https://t.co/OFyjDspKfG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-25T12:00:57.000Z",
+        "description": "在你的个人资料中添加简介",
+        "id": "2058879697011019776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115910591697285577",
+        "name": "查拉图斯特拉.",
+        "pinned_tweet_id": "2114025251646656699",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058879697011019776/1779711138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058883784288927744/va7XxYIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 522,
+          "following_count": 160,
+          "like_count": 175,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 145
+        },
+        "url": "",
+        "username": "Zarathustra8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-20T12:16:30.000Z",
+        "description": "這裡鱗溯 女孩子互fo大歡迎 我zc/o/高負能/嘴髒\n我接雪兔定制\n提問箱：https://t.co/xnmQv3MTvh\n抑郁/焦虑/躁狂/精分/… 治疗中\n我接伤口定制 互fo大欢迎\n🚪52 解锁好友位 不开放朋友圈 但是消息看到都会回",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/linsu_1102",
+                "end": 62,
+                "expanded_url": "https://ngl.link/linsu_1102",
+                "start": 39,
+                "url": "https://t.co/xnmQv3MTvh"
+              }
+            ]
+          }
+        },
+        "id": "2112517952344096768",
+        "is_identity_verified": false,
+        "location": "Tokyo",
+        "most_recent_tweet_id": "2115788404885795009",
+        "name": "鱗（接雪兔定制）",
+        "pinned_tweet_id": "2115308201096949813",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112517952344096768/1792498729",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112518575126908928/YEeIqCg0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 85,
+          "following_count": 51,
+          "like_count": 772,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 127
+        },
+        "url": "",
+        "username": "Linsu_0211",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

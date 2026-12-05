@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2058879697011019776",
+    "conversation_id": "2116605367652347916",
+    "created_at": "2026-10-31T19:24:03.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T20:24:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116612182851092813"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2100304900613890048",
+          "start": 0,
+          "username": "Babyoov3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116612182851092813",
+    "in_reply_to_user_id": "2100304900613890048",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116605367652347916",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Babyoov3 好美好美"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1442,
+        "media_key": "3_2116605346047565824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV-xWRTboAAEId8.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116605346039169024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV-xWRRbgAAEo8o.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2058879697011019776",
+        "conversation_id": "2116605367652347916",
+        "created_at": "2026-10-31T19:24:03.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T20:24:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116612182851092813"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2100304900613890048",
+              "start": 0,
+              "username": "Babyoov3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116612182851092813",
+        "in_reply_to_user_id": "2100304900613890048",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116605367652347916",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Babyoov3 好美好美"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116605346047565824",
+            "3_2116605346039169024"
+          ]
+        },
+        "author_id": "2100304900613890048",
+        "conversation_id": "2116605367652347916",
+        "created_at": "2026-10-31T18:56:58.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T19:56:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116605367652347916"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 19,
+              "start": 14,
+              "tag": "女同性恋"
+            },
+            {
+              "end": 25,
+              "start": 21,
+              "tag": "les"
+            },
+            {
+              "end": 31,
+              "start": 27,
+              "tag": "WLW"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pWCF9amyrF",
+              "end": 55,
+              "expanded_url": "https://x.com/Babyoov3/status/2116605367652347916/photo/1",
+              "media_key": "3_2116605346047565824",
+              "start": 32,
+              "url": "https://t.co/pWCF9amyrF"
+            },
+            {
+              "display_url": "pic.x.com/pWCF9amyrF",
+              "end": 55,
+              "expanded_url": "https://x.com/Babyoov3/status/2116605367652347916/photo/1",
+              "media_key": "3_2116605346039169024",
+              "start": 32,
+              "url": "https://t.co/pWCF9amyrF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116605367652347916",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116605346047565824"
+          },
+          {
+            "media_key": "3_2116605346039169024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 150,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "跟我一起下地狱也算上天堂了 #女同性恋  #les  #WLW https://t.co/pWCF9amyrF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-25T12:00:57.000Z",
+        "description": "在你的个人资料中添加简介",
+        "id": "2058879697011019776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116612182851092813",
+        "name": "查拉图斯特拉.",
+        "pinned_tweet_id": "2114025251646656699",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058879697011019776/1779711138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058883784288927744/va7XxYIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 522,
+          "following_count": 161,
+          "like_count": 176,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 146
+        },
+        "url": "",
+        "username": "Zarathustra8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-16T19:26:44.000Z",
+        "description": "自负傲娇公主病 女同纯0",
+        "id": "2100304900613890048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116605367652347916",
+        "name": "我也想平静",
+        "pinned_tweet_id": "2106083187600523647",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2100304900613890048/1790665511",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104813953658609664/KELG3xog_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6,
+          "following_count": 18,
+          "like_count": 353,
+          "listed_count": 0,
+          "media_count": 30,
+          "tweet_count": 397
+        },
+        "url": "",
+        "username": "Babyoov3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

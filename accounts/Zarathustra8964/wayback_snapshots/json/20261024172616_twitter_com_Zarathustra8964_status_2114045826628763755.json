@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2058879697011019776",
+    "conversation_id": "2114024578351837664",
+    "created_at": "2026-10-24T17:26:16.000Z",
+    "display_text_range": [
+      16,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T18:26:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114045826628763755"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1888612473483276288",
+          "start": 0,
+          "username": "shuerzhishangg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114045826628763755",
+    "in_reply_to_user_id": "1888612473483276288",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114044213830819919",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@shuerzhishangg 抱抱我们一起耍起"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2058879697011019776",
+        "conversation_id": "2114024578351837664",
+        "created_at": "2026-10-24T17:26:16.000Z",
+        "display_text_range": [
+          16,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T18:26:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114045826628763755"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1888612473483276288",
+              "start": 0,
+              "username": "shuerzhishangg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114045826628763755",
+        "in_reply_to_user_id": "1888612473483276288",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114044213830819919",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@shuerzhishangg 抱抱我们一起耍起"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1888612473483276288",
+        "conversation_id": "2114024578351837664",
+        "created_at": "2026-10-24T17:19:52.000Z",
+        "display_text_range": [
+          17,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T18:19:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114044213830819919"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2058879697011019776",
+              "start": 0,
+              "username": "Zarathustra8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114044213830819919",
+        "in_reply_to_user_id": "2058879697011019776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 12,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114024578351837664",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Zarathustra8964 😭抱抱老师要好好的呀，多为自己想一点，我之前也是为了另一半担惊受怕整天自残，现在已经耍起了整个人都自私冷漠的😢"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-25T12:00:57.000Z",
+        "description": "在你的个人资料中添加简介",
+        "id": "2058879697011019776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114045826628763755",
+        "name": "查拉图斯特拉.",
+        "pinned_tweet_id": "2114025251646656699",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058879697011019776/1779711138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058883784288927744/va7XxYIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 435,
+          "following_count": 152,
+          "like_count": 160,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 136
+        },
+        "url": "",
+        "username": "Zarathustra8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-09T15:34:45.000Z",
+        "description": "女同，全世界最希望陆婷幸福之人                                    \n有的图片被吞了可以私我 小厨师：grokAI  俺只是整理修改了一下。感谢喜欢  有点强迫症所以不定时删除回复🐱向我匿名提问↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yhm5858",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yhm5858",
+                "start": 0,
+                "url": "https://t.co/XQGXxCnMSU"
+              }
+            ]
+          }
+        },
+        "id": "1888612473483276288",
+        "is_identity_verified": false,
+        "location": "( ⌯' '⌯)📱",
+        "most_recent_tweet_id": "2114044213830819919",
+        "name": "绝望的老实入",
+        "pinned_tweet_id": "2064038120602091749",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1888612473483276288/1767003675",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103010185191337984/WhjX2wlo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4840,
+          "following_count": 52,
+          "like_count": 69,
+          "listed_count": 4,
+          "media_count": 156,
+          "tweet_count": 302
+        },
+        "url": "https://t.co/XQGXxCnMSU",
+        "username": "shuerzhishangg",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

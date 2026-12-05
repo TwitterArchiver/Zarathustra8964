@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2058879697011019776",
+    "conversation_id": "2114685507171156121",
+    "created_at": "2026-10-27T17:48:37.000Z",
+    "display_text_range": [
+      25,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T18:48:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115138612765569299"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1610384353972088834",
+          "start": 0,
+          "username": "zhyw1715328640"
+        },
+        {
+          "end": 24,
+          "id": "1971840162134175744",
+          "start": 16,
+          "username": "Ap89372"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115138612765569299",
+    "in_reply_to_user_id": "1610384353972088834",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115058439634465004",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zhyw1715328640 @Ap89372 ？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2058879697011019776",
+        "conversation_id": "2114685507171156121",
+        "created_at": "2026-10-27T17:48:37.000Z",
+        "display_text_range": [
+          25,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T18:48:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115138612765569299"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1610384353972088834",
+              "start": 0,
+              "username": "zhyw1715328640"
+            },
+            {
+              "end": 24,
+              "id": "1971840162134175744",
+              "start": 16,
+              "username": "Ap89372"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115138612765569299",
+        "in_reply_to_user_id": "1610384353972088834",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115058439634465004",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zhyw1715328640 @Ap89372 ？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1610384353972088834",
+        "conversation_id": "2114685507171156121",
+        "created_at": "2026-10-27T12:30:02.000Z",
+        "display_text_range": [
+          9,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T13:30:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115058439634465004"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1971840162134175744",
+              "start": 0,
+              "username": "Ap89372"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115058439634465004",
+        "in_reply_to_user_id": "1971840162134175744",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1742,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114685507171156121",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ap89372 吧唧并不属于雄性，只是他们凑巧有而已"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-25T12:00:57.000Z",
+        "description": "在你的个人资料中添加简介",
+        "id": "2058879697011019776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115138612765569299",
+        "name": "查拉图斯特拉.",
+        "pinned_tweet_id": "2114025251646656699",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058879697011019776/1779711138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058883784288927744/va7XxYIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 523,
+          "following_count": 160,
+          "like_count": 174,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 144
+        },
+        "url": "",
+        "username": "Zarathustra8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-01-03T21:15:43.000Z",
+        "description": "答案",
+        "id": "1610384353972088834",
+        "is_identity_verified": false,
+        "location": "你找不到",
+        "most_recent_tweet_id": "2115084090710118878",
+        "name": "着火逸闻",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1876655927081967617/GIXzdfnO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 93,
+          "following_count": 965,
+          "like_count": 1075,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 200
+        },
+        "url": "",
+        "username": "zhyw1715328640",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-27T07:31:55.000Z",
+        "description": "我爱发啥就发啥\n匿名留言：https://t.co/1T3bL0nEf2",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ap89327",
+                "end": 36,
+                "expanded_url": "https://ngl.link/ap89327",
+                "start": 13,
+                "url": "https://t.co/1T3bL0nEf2"
+              }
+            ]
+          }
+        },
+        "id": "1971840162134175744",
+        "is_identity_verified": false,
+        "location": "1",
+        "most_recent_tweet_id": "2115108939159511094",
+        "name": "有点困",
+        "pinned_tweet_id": "1989265091397873674",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1971840162134175744/1759072968",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114586116234104832/XhZ7MxrG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 127,
+          "following_count": 155,
+          "like_count": 853,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 32
+        },
+        "url": "",
+        "username": "Ap89372",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

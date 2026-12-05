@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2058879697011019776",
+    "conversation_id": "2114025251646656699",
+    "created_at": "2026-10-24T18:22:50.000Z",
+    "display_text_range": [
+      13,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T19:22:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114060060766949862"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1459466448133255170",
+          "start": 0,
+          "username": "lutouwoaini"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114060060766949862",
+    "in_reply_to_user_id": "1459466448133255170",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114045179070202000",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@lutouwoaini 好👌"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2058879697011019776",
+        "conversation_id": "2114025251646656699",
+        "created_at": "2026-10-24T18:22:50.000Z",
+        "display_text_range": [
+          13,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T19:22:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114060060766949862"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1459466448133255170",
+              "start": 0,
+              "username": "lutouwoaini"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114060060766949862",
+        "in_reply_to_user_id": "1459466448133255170",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114045179070202000",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@lutouwoaini 好👌"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1459466448133255170",
+        "conversation_id": "2114025251646656699",
+        "created_at": "2026-10-24T17:23:42.000Z",
+        "display_text_range": [
+          17,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T18:23:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114045179070202000"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2058879697011019776",
+              "start": 0,
+              "username": "Zarathustra8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114045179070202000",
+        "in_reply_to_user_id": "2058879697011019776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 59,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114025251646656699",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Zarathustra8964 你的幸福才应该是第一"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-25T12:00:57.000Z",
+        "description": "在你的个人资料中添加简介",
+        "id": "2058879697011019776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114060060766949862",
+        "name": "查拉图斯特拉.",
+        "pinned_tweet_id": "2114025251646656699",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058879697011019776/1779711138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058883784288927744/va7XxYIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 442,
+          "following_count": 152,
+          "like_count": 159,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 139
+        },
+        "url": "",
+        "username": "Zarathustra8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-13T10:21:45.000Z",
+        "description": "你好👋｜性别认同为“双足站立的生命体”｜世界上最会说废话的家伙｜Dom｜Infp｜女权｜提问箱https://t.co/CEYI4lCwS8｜互fo私信！",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lutot",
+                "end": 70,
+                "expanded_url": "https://ngl.link/lutot",
+                "start": 47,
+                "url": "https://t.co/CEYI4lCwS8"
+              }
+            ]
+          }
+        },
+        "id": "1459466448133255170",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114059242345017746",
+        "name": "在十八岁自杀",
+        "pinned_tweet_id": "2105810946811892155",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1459466448133255170/1745497885",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2026284118439505920/3zv8-GLx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 366,
+          "following_count": 108,
+          "like_count": 905,
+          "listed_count": 2,
+          "media_count": 71,
+          "tweet_count": 666
+        },
+        "url": "",
+        "username": "lutouwoaini",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

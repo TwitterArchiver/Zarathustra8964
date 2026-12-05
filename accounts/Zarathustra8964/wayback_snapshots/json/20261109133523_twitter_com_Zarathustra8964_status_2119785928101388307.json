@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2058879697011019776",
+    "conversation_id": "2119471375593484323",
+    "created_at": "2026-11-09T13:35:23.000Z",
+    "display_text_range": [
+      16,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T14:35:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119785928101388307"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1016907571041427456",
+          "start": 0,
+          "username": "PriscillaNikke"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119785928101388307",
+    "in_reply_to_user_id": "1016907571041427456",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119471375593484323",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@PriscillaNikke 你男的女的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2119471366462406656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWnf-nWagAAK01M.jpg",
+        "width": 862
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2058879697011019776",
+        "conversation_id": "2119471375593484323",
+        "created_at": "2026-11-09T13:35:23.000Z",
+        "display_text_range": [
+          16,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T14:35:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119785928101388307"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1016907571041427456",
+              "start": 0,
+              "username": "PriscillaNikke"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119785928101388307",
+        "in_reply_to_user_id": "1016907571041427456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119471375593484323",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PriscillaNikke 你男的女的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119471366462406656"
+          ]
+        },
+        "author_id": "1016907571041427456",
+        "conversation_id": "2119471375593484323",
+        "created_at": "2026-11-08T16:45:28.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T17:45:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119471375593484323"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 13,
+              "start": 10,
+              "tag": "le"
+            },
+            {
+              "end": 18,
+              "start": 14,
+              "tag": "wlw"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/q2Eofe7dWp",
+              "end": 42,
+              "expanded_url": "https://x.com/PriscillaNikke/status/2119471375593484323/photo/1",
+              "media_key": "3_2119471366462406656",
+              "start": 19,
+              "url": "https://t.co/q2Eofe7dWp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119471375593484323",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2119471366462406656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8793,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "母狗每天都很饥渴呢 #le #wlw https://t.co/q2Eofe7dWp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-25T12:00:57.000Z",
+        "description": "在你的个人资料中添加简介",
+        "id": "2058879697011019776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119785928101388307",
+        "name": "查拉图斯特拉.",
+        "pinned_tweet_id": "2114025251646656699",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058879697011019776/1779711138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058883784288927744/va7XxYIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 525,
+          "following_count": 166,
+          "like_count": 195,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 174
+        },
+        "url": "",
+        "username": "Zarathustra8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-07-11T04:50:32.000Z",
+        "description": "",
+        "id": "1016907571041427456",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119711185914523819",
+        "name": "Lapin",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1016907571041427456/1794157598",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118352323663777792/5x6XNOWN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 2,
+          "like_count": 13,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 8
+        },
+        "url": "",
+        "username": "PriscillaNikke",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

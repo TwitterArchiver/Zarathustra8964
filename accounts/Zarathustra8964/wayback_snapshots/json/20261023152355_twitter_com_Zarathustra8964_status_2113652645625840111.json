@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2058879697011019776",
+    "conversation_id": "2113629085809434954",
+    "created_at": "2026-10-23T15:23:55.000Z",
+    "display_text_range": [
+      15,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T16:23:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113652645625840111"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "746958386080550914",
+          "start": 0,
+          "username": "Marie40076671"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113652645625840111",
+    "in_reply_to_user_id": "746958386080550914",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113645466835653011",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Marie40076671 呀呼呼"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2058879697011019776",
+        "conversation_id": "2113629085809434954",
+        "created_at": "2026-10-23T15:23:55.000Z",
+        "display_text_range": [
+          15,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T16:23:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113652645625840111"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "746958386080550914",
+              "start": 0,
+              "username": "Marie40076671"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113652645625840111",
+        "in_reply_to_user_id": "746958386080550914",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113645466835653011",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Marie40076671 呀呼呼"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "746958386080550914",
+        "conversation_id": "2113629085809434954",
+        "created_at": "2026-10-23T14:55:23.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T15:55:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113645466835653011"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2058879697011019776",
+              "start": 0,
+              "username": "Zarathustra8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113645466835653011",
+        "in_reply_to_user_id": "2058879697011019776",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113629085809434954",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Zarathustra8964 好幸福啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-25T12:00:57.000Z",
+        "description": "在你的个人资料中添加简介",
+        "id": "2058879697011019776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113652645625840111",
+        "name": "查拉图斯特拉.",
+        "pinned_tweet_id": "2097058375842537954",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058879697011019776/1779711138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058883784288927744/va7XxYIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 430,
+          "following_count": 149,
+          "like_count": 156,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 121
+        },
+        "url": "",
+        "username": "Zarathustra8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-06-26T06:48:52.000Z",
+        "description": "无名氏一枚\n09 抑郁 精神病 割手 抽烟 戒悠米ing 中职生\n求你们爱我呀´ₒ⦁⩊⦁ₒ`,很好相处，请和我玩！",
+        "id": "746958386080550914",
+        "is_identity_verified": false,
+        "location": "大肠",
+        "most_recent_tweet_id": "2113647326523002979",
+        "name": "Marie",
+        "pinned_tweet_id": "2113244855162052999",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/746958386080550914/1792588430",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113264371539591168/0oLOvRbG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 60,
+          "following_count": 106,
+          "like_count": 675,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 154
+        },
+        "url": "",
+        "username": "Marie40076671",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
