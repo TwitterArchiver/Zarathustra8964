@@ -1,0 +1,371 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2058879697011019776",
+    "conversation_id": "2129576600387932451",
+    "created_at": "2026-12-07T17:48:14.000Z",
+    "display_text_range": [
+      31,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T18:48:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129996419537023317"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1260553941714186241",
+          "start": 0,
+          "username": "whyyoutouzhele"
+        },
+        {
+          "end": 30,
+          "id": "1518404201168007168",
+          "start": 16,
+          "username": "godspeedyou50"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129996419537023317",
+    "in_reply_to_user_id": "1260553941714186241",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129576600387932451",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@whyyoutouzhele @godspeedyou50 我！变成了！一只鸡！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2129237758686134272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYySddjWAAAEEe3.jpg",
+        "width": 1225
+      },
+      {
+        "height": 2622,
+        "media_key": "3_2129237769281052672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYySeFBXoAAE1m-.jpg",
+        "width": 1206
+      },
+      {
+        "height": 1581,
+        "media_key": "3_2129237777044611072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYySeh8WIAAhGTg.jpg",
+        "width": 1206
+      },
+      {
+        "height": 2063,
+        "media_key": "3_2129237783214444544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYySe47WUAAImvL.jpg",
+        "width": 1250
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2058879697011019776",
+        "conversation_id": "2129576600387932451",
+        "created_at": "2026-12-07T17:48:14.000Z",
+        "display_text_range": [
+          31,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T18:48:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129996419537023317"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1260553941714186241",
+              "start": 0,
+              "username": "whyyoutouzhele"
+            },
+            {
+              "end": 30,
+              "id": "1518404201168007168",
+              "start": 16,
+              "username": "godspeedyou50"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129996419537023317",
+        "in_reply_to_user_id": "1260553941714186241",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129576600387932451",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@whyyoutouzhele @godspeedyou50 我！变成了！一只鸡！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129237758686134272",
+            "3_2129237769281052672",
+            "3_2129237777044611072",
+            "3_2129237783214444544"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2129576600387932451",
+        "created_at": "2026-12-06T14:00:01.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T15:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129576600387932451"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jvJxwxLz84",
+              "end": 159,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2129576600387932451/photo/1",
+              "media_key": "3_2129237758686134272",
+              "start": 136,
+              "url": "https://t.co/jvJxwxLz84"
+            },
+            {
+              "display_url": "pic.x.com/jvJxwxLz84",
+              "end": 159,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2129576600387932451/photo/2",
+              "media_key": "3_2129237769281052672",
+              "start": 136,
+              "url": "https://t.co/jvJxwxLz84"
+            },
+            {
+              "display_url": "pic.x.com/jvJxwxLz84",
+              "end": 159,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2129576600387932451/photo/3",
+              "media_key": "3_2129237777044611072",
+              "start": 136,
+              "url": "https://t.co/jvJxwxLz84"
+            },
+            {
+              "display_url": "pic.x.com/jvJxwxLz84",
+              "end": 159,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2129576600387932451/photo/4",
+              "media_key": "3_2129237783214444544",
+              "start": 136,
+              "url": "https://t.co/jvJxwxLz84"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129576600387932451",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129237758686134272"
+          },
+          {
+            "media_key": "3_2129237769281052672"
+          },
+          {
+            "media_key": "3_2129237777044611072"
+          },
+          {
+            "media_key": "3_2129237783214444544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "山姆的精选虾皮检出“金刚烷胺”\n12月5日，一名小红书网友发帖，自己于11月11日在山姆购买 Member’s Mark 精选虾皮，委托第三方检测后，检出金刚烷胺120微克/公斤。\n网友拿到报告后立即联系山姆客服，但“一晃半个月过去了，一直没有收到客服回访、跟进电话”。\n\n早在2019年，农业农村部发布的《水产养殖用药明白纸》就已将金刚烷胺列入水生食品动物禁止使用的药品。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 245,
+          "impression_count": 292985,
+          "like_count": 1071,
+          "quote_count": 144,
+          "reply_count": 194,
+          "retweet_count": 138
+        },
+        "reply_settings": "everyone",
+        "text": "山姆的精选虾皮检出“金刚烷胺”\n12月5日，一名小红书网友发帖，自己于11月11日在山姆购买 Member’s Mark 精选虾皮，委托第三方检测后，检出金刚烷胺120微克/公斤。\n网友拿到报告后立即联系山姆客服，但“一晃半个月过去了，一直没有收到客服回访、跟进电话”。 https://t.co/jvJxwxLz84"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-25T12:00:57.000Z",
+        "description": "在你的个人资料中添加简介",
+        "id": "2058879697011019776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129996419537023317",
+        "name": "查拉图斯特拉.",
+        "pinned_tweet_id": "2114025251646656699",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058879697011019776/1779711138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058883784288927744/va7XxYIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 548,
+          "following_count": 166,
+          "like_count": 192,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 194
+        },
+        "url": "",
+        "username": "Zarathustra8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2129983178454487335",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2125926580216033348",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2280296,
+          "following_count": 1089,
+          "like_count": 10889,
+          "listed_count": 8993,
+          "media_count": 58141,
+          "tweet_count": 65636
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-25T01:39:19.000Z",
+        "description": "一个违背了良知od喝大酒的神棍。\n☯️算命后付不怕跑单｜代请符箓、祈福请私讯\n宗教现代哲学文化传播者，又称古典心理医生。",
+        "id": "1518404201168007168",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129910544106946784",
+        "name": "Jahseh",
+        "pinned_tweet_id": "2096142160496328763",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1518404201168007168/1792429642",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1995041133718806528/w9GwOku2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2862,
+          "following_count": 872,
+          "like_count": 1690,
+          "listed_count": 2,
+          "media_count": 235,
+          "tweet_count": 3612
+        },
+        "url": "",
+        "username": "godspeedyou50",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2133883155610484736"
+      ]
+    },
+    "author_id": "2058879697011019776",
+    "conversation_id": "2133809299159912806",
+    "created_at": "2026-12-18T11:12:46.000Z",
+    "display_text_range": [
+      22,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T12:12:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133883161956544818"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1680560555936088065",
+          "start": 0,
+          "username": "ourakus3n1n"
+        },
+        {
+          "end": 21,
+          "id": "1840720004620361728",
+          "start": 13,
+          "username": "liz8964"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/AYfkRBB51i",
+          "end": 58,
+          "expanded_url": "https://x.com/Zarathustra8964/status/2133883161956544818/photo/1",
+          "media_key": "3_2133883155610484736",
+          "start": 35,
+          "url": "https://t.co/AYfkRBB51i"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133883161956544818",
+    "in_reply_to_user_id": "1680560555936088065",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2133883155610484736"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133865750331035811",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ourakus3n1n @liz8964 瞎说，进去了还能玩手机？ https://t.co/AYfkRBB51i"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1572,
+        "media_key": "3_2133883155610484736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZ0TbJpaQAArG2a.jpg",
+        "width": 333
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2133883155610484736"
+          ]
+        },
+        "author_id": "2058879697011019776",
+        "conversation_id": "2133809299159912806",
+        "created_at": "2026-12-18T11:12:46.000Z",
+        "display_text_range": [
+          22,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T12:12:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133883161956544818"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1680560555936088065",
+              "start": 0,
+              "username": "ourakus3n1n"
+            },
+            {
+              "end": 21,
+              "id": "1840720004620361728",
+              "start": 13,
+              "username": "liz8964"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/AYfkRBB51i",
+              "end": 58,
+              "expanded_url": "https://x.com/Zarathustra8964/status/2133883161956544818/photo/1",
+              "media_key": "3_2133883155610484736",
+              "start": 35,
+              "url": "https://t.co/AYfkRBB51i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133883161956544818",
+        "in_reply_to_user_id": "1680560555936088065",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2133883155610484736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133865750331035811",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ourakus3n1n @liz8964 瞎说，进去了还能玩手机？ https://t.co/AYfkRBB51i"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1680560555936088065",
+        "conversation_id": "2133809299159912806",
+        "created_at": "2026-12-18T10:03:34.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T11:03:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133865750331035811"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1840720004620361728",
+              "start": 0,
+              "username": "liz8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133865750331035811",
+        "in_reply_to_user_id": "1840720004620361728",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 88,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133809299159912806",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@liz8964 进去了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-25T12:00:57.000Z",
+        "description": "在你的个人资料中添加简介",
+        "id": "2058879697011019776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133883161956544818",
+        "name": "查拉图斯特拉.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058879697011019776/1779711138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058883784288927744/va7XxYIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 543,
+          "following_count": 165,
+          "like_count": 195,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 196
+        },
+        "url": "",
+        "username": "Zarathustra8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-16T12:50:41.000Z",
+        "description": "皆無",
+        "id": "1680560555936088065",
+        "is_identity_verified": false,
+        "location": "l",
+        "most_recent_tweet_id": "2133872186062684666",
+        "name": "恋痛症T",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1680560555936088065/1776333766",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121263791661080576/Rxt8_NY2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 45,
+          "following_count": 203,
+          "like_count": 1066,
+          "listed_count": 1,
+          "media_count": 6,
+          "tweet_count": 2994
+        },
+        "url": "",
+        "username": "ourakus3n1n",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-30T11:47:15.000Z",
+        "description": "",
+        "id": "1840720004620361728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2133882571251741177",
+        "name": "Ritsuki",
+        "pinned_tweet_id": "2110696483687383528",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1840720004620361728/1793866113",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123325920492888064/32anEuLL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 462,
+          "following_count": 230,
+          "like_count": 475,
+          "listed_count": 2,
+          "media_count": 115,
+          "tweet_count": 887
+        },
+        "url": "",
+        "username": "liz8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

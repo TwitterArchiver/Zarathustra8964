@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2058879697011019776",
+    "conversation_id": "2131886105687695725",
+    "created_at": "2026-12-12T22:57:10.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T23:57:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131886105687695725"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/jokieliu/statu…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/jokieliu/status/2131348416747966803",
+          "start": 10,
+          "url": "https://t.co/9owGIdvQtK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131886105687695725",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131348416747966803",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "天安门原来是安全词 https://t.co/9owGIdvQtK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1246,
+        "media_key": "3_2131348410108436480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZQSFi0bYAAVo1I.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2058879697011019776",
+        "conversation_id": "2131886105687695725",
+        "created_at": "2026-12-12T22:57:10.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T23:57:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131886105687695725"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jokieliu/statu…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/jokieliu/status/2131348416747966803",
+              "start": 10,
+              "url": "https://t.co/9owGIdvQtK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131886105687695725",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131348416747966803",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "天安门原来是安全词 https://t.co/9owGIdvQtK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131348410108436480"
+          ]
+        },
+        "author_id": "313009264",
+        "conversation_id": "2131348416747966803",
+        "created_at": "2026-12-11T11:20:35.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T12:20:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131348416747966803"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rqb43kcW77",
+              "end": 41,
+              "expanded_url": "https://x.com/jokieliu/status/2131348416747966803/photo/1",
+              "media_key": "3_2131348410108436480",
+              "start": 18,
+              "url": "https://t.co/rqb43kcW77"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131348416747966803",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131348410108436480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 500,
+          "impression_count": 1201237,
+          "like_count": 8054,
+          "quote_count": 30,
+          "reply_count": 257,
+          "retweet_count": 127
+        },
+        "reply_settings": "everyone",
+        "text": "这太艺术了我甚至不知道该有什么反应 https://t.co/rqb43kcW77"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-05-25T12:00:57.000Z",
+        "description": "在你的个人资料中添加简介",
+        "id": "2058879697011019776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131886105687695725",
+        "name": "查拉图斯特拉.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058879697011019776/1779711138",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058883784288927744/va7XxYIs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 545,
+          "following_count": 168,
+          "like_count": 193,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 195
+        },
+        "url": "",
+        "username": "Zarathustra8964",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-06-08T01:03:24.000Z",
+        "description": "🇨🇳/metalhead and two cats 🐈",
+        "id": "313009264",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131756988619264295",
+        "name": "Giokielicious",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/313009264/1651916835",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2022301356112187392/Yn6eZLZ4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35568,
+          "following_count": 1044,
+          "like_count": 47363,
+          "listed_count": 172,
+          "media_count": 3262,
+          "tweet_count": 21763
+        },
+        "url": "",
+        "username": "jokieliu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
